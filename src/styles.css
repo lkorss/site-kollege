@@ -1965,12 +1965,6 @@ html[lang="kk"] .hero-title {
   overflow-wrap: anywhere;
 }
 
-.qr-feature__copy .qr-feature__note {
-  margin: 0.5rem 0 0;
-  color: var(--gold-light);
-  font-size: 0.9rem;
-}
-
 .site-footer {
   display: flex;
   align-items: center;
